@@ -1,0 +1,32 @@
+.learner {
+  background-color: white;
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.learner h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.learner p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.scores {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.scores h3 {
+  color: #34495e;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}

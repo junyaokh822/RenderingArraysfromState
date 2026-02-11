@@ -1,0 +1,17 @@
+.score {
+  background-color: white;
+  padding: 8px 12px;
+  margin-bottom: 5px;
+  border-radius: 3px;
+  border-left: 4px solid black;
+}
+
+.score p {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 0.95rem;
+}
+
+.score:last-child {
+  margin-bottom: 0;
+}
